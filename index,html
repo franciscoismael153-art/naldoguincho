@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naldo Guincho</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#0b3d91;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.container{
+background:white;
+color:#333;
+padding:25px;
+border-radius:12px;
+max-width:400px;
+margin:auto;
+}
+
+h1{
+color:#0b3d91;
+}
+
+select,input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+background:#25D366;
+color:white;
+border:none;
+padding:15px;
+width:100%;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1ebe5d;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🚨 Naldo Guincho</h1>
+<p>Atendimento rápido em Propriá-SE</p>
+
+<input id="nome" placeholder="Seu nome">
+
+<input id="local" placeholder="Sua localização">
+
+<select id="problema">
+<option>Pane mecânica</option>
+<option>Bateria descarregada</option>
+<option>Pneu furado</option>
+<option>Acidente</option>
+<option>Falta de combustível</option>
+<option>Preciso de guincho</option>
+</select>
+
+<button onclick="enviar()">CHAMAR GUINCHO</button>
+
+</div>
+
+<script>
+
+function enviar(){
+
+var nome = document.getElementById("nome").value
+var local = document.getElementById("local").value
+var problema = document.getElementById("problema").value
+
+var mensagem =
+"🚨 Pedido de Guincho%0A%0A"+
+"Nome: "+nome+"%0A"+
+"Localização: "+local+"%0A"+
+"Problema: "+problema
+
+var numero = "5579999680744"
+
+var url = "https://wa.me/"+numero+"?text="+mensagem
+
+window.open(url)
+
+}
+
+</script>
+
+</body>
+</html>
